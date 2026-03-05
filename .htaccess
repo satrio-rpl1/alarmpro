@@ -1,0 +1,4 @@
+DirectoryIndex index.php index.html
+RewriteEngine On
+RewriteCond %{REQUEST_URI} ^/alarm12/audio/
+RewriteRule ^audio/(.+)$ audio.php?id=$1 [QSA,NC]
